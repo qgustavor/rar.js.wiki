@@ -29,7 +29,7 @@ runExample()
 
 In this example, the promise resolves when the archive has been opened and validated successfully. If the archive is of an invalid format or cannot be read, an appropriate error will be thrown.
 
-In the above example both `archive` and `archive.entries[0]` are plain objects: no classes or prototypes are being used in order to improve performance. Also, the entire file was loaded in memory: you can use streams to avoid that, for more info [the streaming example](#streaming-example).
+In the above example both `archive` and `archive.entries[0]` are plain objects: no classes or prototypes are being used in order to improve performance. Also, the entire file was loaded in memory: you can use streams to avoid that, for more info check [the streaming example](#streaming-example).
 
 Split Volumes
 ---
